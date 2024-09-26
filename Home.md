@@ -4,7 +4,7 @@ Nama : Sania Apriza
 
 # Arsitektur Komputer
 
-> ## SOAL <br> Carilah perbedaan antara Arsitektur Linux Oc dengan  Windows </br>
+> ## SOAL <br> Carilah perbedaan antara Arsitektur Linux Oc dengan  Windows 
 <br> Jawab : 
 <br><br>
 A. Kernel 
