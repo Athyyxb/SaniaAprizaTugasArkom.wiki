@@ -6,7 +6,7 @@ Nama : Sania Apriza
 
 > ## SOAL <br> Carilah perbedaan antara Arsitektur Linux Oc dengan  Windows </br>
 <br> Jawab : 
-<br><br># 
+<br><br>
 A. Kernel 
    - Linux OS : 
      * Kernel Monolitik : Semua fungsi inti, termasuk perangkat keras, memori, dan driver, dijalankan dalam satu kernel.
